@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Chrono Parser</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="titleRow">
+        <h1>Simple Chrono Parser</h1>
+        <button id="themeToggle" type="button" class="themeToggle">Dark mode</button>
+      </div>
+      <p class="subtitle">Type natural language and get the parsed local date/time.</p>
+
+      <label for="inputText">Natural language date/time</label>
+      <div class="row">
+        <input
+          id="inputText"
+          type="text"
+          placeholder="Thursday at 3am Eastern"
+          autocomplete="off"
+        />
+        <button id="parseButton" type="button">Parse</button>
+      </div>
+
+      <p class="hint">Examples: "tomorrow 8pm", "next Friday noon Pacific", "March 1 at 9:30 Central"</p>
+
+      <section class="result" id="result" aria-live="polite">
+        <p class="muted">No parsed date yet.</p>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
